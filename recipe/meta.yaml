@@ -3,7 +3,7 @@
 
 package:
   name: r-pedquant
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 97cce7b95e13fc86f6c9ee3513d8609926d9faf7fecdb265268ad38d6d42622e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
